@@ -1,3 +1,3 @@
 # Hike
 
-https://github.com/CNSensei/Hike/deployments/github-pages
+https://cnsensei.github.io/Hike/
